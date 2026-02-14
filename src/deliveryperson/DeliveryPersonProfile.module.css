@@ -1,0 +1,67 @@
+.profileContainer {
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: #f9f9f9;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .profileContainer h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 24px;
+    color: #333;
+  }
+  
+  .profileForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .profileForm label {
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 4px;
+  }
+  
+  .profileForm input[type="text"],
+  .profileForm input[type="email"],
+  .profileForm input[type="file"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #fff;
+  }
+  
+  .profileForm input:disabled {
+    background-color: #eee;
+    color: #777;
+  }
+  
+  .profileForm button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .profileForm button:hover {
+    background-color: #0056b3;
+  }
+  
+  .profileForm button[type="button"] {
+    background-color: #6c757d;
+  }
+  
+  .profileForm button[type="button"]:hover {
+    background-color: #5a6268;
+  }
+  

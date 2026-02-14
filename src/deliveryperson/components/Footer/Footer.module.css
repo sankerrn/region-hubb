@@ -1,0 +1,22 @@
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  background-color: #2e2e2e; /* dark header */
+  color: #ffffff; /* set text color to white */
+}
+
+
+.footerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.footer p:first-child {
+  font-weight: bold;
+}

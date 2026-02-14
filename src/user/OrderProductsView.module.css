@@ -1,0 +1,455 @@
+.container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 80px;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background-color: #FAFAFA;
+  min-height: 100vh;
+  font-weight: 700; /* Changed from bold to 700 for consistency */
+}
+
+.header {
+  margin-bottom: 3rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Complaint Section Styles */
+.complaintSection {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e0e0e0;
+}
+
+.complaintBtn, .viewComplaintBtn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background-color: #000;
+  color: white;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.complaintBtn:hover {
+  background-color: #333;
+}
+
+.viewComplaintBtn {
+  background-color: #555;
+}
+
+.viewComplaintBtn:hover {
+  background-color: #777;
+}
+
+.complaintStatus {
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Complaint Modal Styles */
+.complaintModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.complaintModalContent {
+  background-color: white;
+  padding: 2rem;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 4px;
+  position: relative;
+}
+
+.complaintTitle {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.complaintFormGroup {
+  margin-bottom: 1rem;
+}
+
+.complaintFormGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.complaintFormGroup input,
+.complaintFormGroup textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.submitComplaintBtn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 1rem;
+  background-color: #000;
+  color: white;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.submitComplaintBtn:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.heading {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  color: #000;
+}
+
+.subheading {
+  font-size: 0.9rem;
+  letter-spacing: 0.3em;
+  color: #777;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.ordersGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.orderCard {
+  background-color: #FFF;
+  border: 1px solid #EEE;
+  padding: 1.5rem;
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #EEE;
+}
+
+.orderId {
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  color: #555;
+  font-weight: 700;
+}
+
+.orderStatus {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.orderDates {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.dateItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.dateLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: #999;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+  font-weight: 700;
+}
+
+.productsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.productCard {
+  border: 1px solid #EEE;
+  padding: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.productCard:hover {
+  background-color: #FAFAFA;
+}
+
+.productImageContainer {
+  width: 100%;
+  height: 200px;
+  background-color: #F5F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.productImage {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.productInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.productName {
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.productDetails {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #555;
+  font-weight: 700;
+}
+
+.productQty {
+  color: #999;
+  font-weight: 700;
+}
+
+.orderTotal {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 1rem;
+  border-top: 1px solid #EEE;
+  font-weight: 700;
+}
+
+/* Modal Styles */
+.productModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background-color: #FFF;
+  width: 90%;
+  max-width: 800px;
+  display: flex;
+  position: relative;
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #000;
+  z-index: 10;
+  font-weight: 700;
+}
+
+.modalImageContainer {
+  width: 50%;
+  background-color: #F5F5F5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.modalImage {
+  max-width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+}
+
+.modalDetails {
+  width: 50%;
+  padding: 2rem;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #EEE;
+}
+
+.modalHeader h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.modalPrice {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #EEE;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.detailRow span:first-child {
+  color: #777;
+}
+
+.reviewSection {
+  margin-top: 2rem;
+}
+
+.sectionTitle {
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  color: #777;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.ratingContainer {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.ratingStar {
+  font-size: 1.5rem;
+  color: #DDD;
+  cursor: pointer;
+  transition: color 0.2s;
+  font-weight: 700;
+}
+
+.ratingStar.active {
+  color: #000;
+}
+
+.reviewTextarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 1rem;
+  border: 1px solid #EEE;
+  margin-bottom: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  font-weight: 700;
+}
+
+.reviewSubmit {
+  width: 100%;
+  padding: 1rem;
+  background-color: #000;
+  color: #FFF;
+  border: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-weight: 700;
+}
+
+.reviewSubmit:hover {
+  background-color: #333;
+}
+
+/* Empty State */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  text-align: center;
+}
+
+.emptyTitle {
+  font-size: 1.5rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  color: #000;
+  font-weight: 700;
+}
+
+.emptySubtitle {
+  font-size: 0.9rem;
+  color: #777;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+/* Message */
+.messageContainer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.9rem;
+  color: #777;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .modalContent {
+    flex-direction: column;
+  }
+  
+  .modalImageContainer,
+  .modalDetails {
+    width: 100%;
+  }
+  
+  .productsContainer {
+    grid-template-columns: 1fr;
+  }
+}

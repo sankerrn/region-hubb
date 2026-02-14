@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="100" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        .text {
+            font-family: 'Poppins', sans-serif;
+            font-size: 40px;
+            font-weight: bold;
+            fill: #2E3A87;
+        }
+        .pointer {
+            fill: #E63946;
+            stroke: #E63946;
+            stroke-width: 2;
+        }
+    </style>
+    
+    <!-- RegionHub Text -->
+    <text x="10" y="60" class="text">Regi</text>
+    
+    <!-- Target-style 'o' -->
+    <g transform="translate(130,45)">
+        <circle cx="0" cy="0" r="15" fill="#E63946" stroke="#E63946" stroke-width="2" />
+        <line x1="-15" y1="0" x2="15" y2="0" stroke="#FFFFFF" stroke-width="3" />
+        <line x1="0" y1="-15" x2="0" y2="15" stroke="#FFFFFF" stroke-width="3" />
+        <circle cx="0" cy="0" r="5" fill="#000000" />
+    </g>
+    
+    <!-- Continue with 'nHub' -->
+    <text x="150" y="60" class="text">nHub</text>
+</svg>

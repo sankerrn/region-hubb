@@ -1,0 +1,63 @@
+.container {
+  padding: 2rem 0;
+}
+
+.paper {
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.heading {
+  font-weight: 600;
+  color: #333;
+}
+
+.subHeading {
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 1rem !important;
+}
+
+.imageCard {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  height: 100%;
+}
+
+.imageCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.galleryImage {
+  object-fit: cover;
+}
+
+.imageOverlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0.5rem;
+}
+
+.deleteButton {
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #f44336;
+}
+
+.deleteButton:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  
+  .paper {
+    padding: 1.5rem;
+  }
+}

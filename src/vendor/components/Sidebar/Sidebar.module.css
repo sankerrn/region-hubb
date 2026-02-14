@@ -1,0 +1,115 @@
+.sidebar {
+  width: 215px;
+  background: #2a2a40;
+  /* background: #f1f1f1; */
+  color: rgb(221, 76, 76);
+  transition: width 0.3s ease;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000; /* Ensure sidebar is above other content */
+}
+.link {
+  text-decoration: none;
+  color: inherit; /* Keeps the text color same as the menu */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.link:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+
+.sidebar.closed {
+  width: 65px;
+}
+
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.menuIcon {
+  font-size: 24px;
+  cursor: pointer;
+  color: #e94560;
+  transition: color 0.3s ease;
+}
+
+.menuIcon:hover {
+  color: #f4ecee; /* Accent color on hover */
+}
+
+.menu {
+  padding: 0;
+}
+
+.menuItem {
+  list-style: none;
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: background 0.3s ease;
+}
+
+.menuItem:hover {
+  background: rgba(233, 69, 96, 0.1); /* Subtle hover effect */
+}
+
+.icon {
+  font-size: 18px;
+  color: #e94560; /* Accent color for icons */
+}
+
+.chevron {
+  font-size: 14px;
+  color: #e94560; /* Accent color for chevrons */
+  margin-left: auto; /* Push chevron to the right */
+}
+
+.subMenu {
+  margin-left: 20px;
+  padding-left: 10px;
+  border-left: 2px solid rgba(233, 69, 96, 0.3); /* Subtle border */
+}
+
+.subMenuItem {
+  list-style: none;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border-radius: 8px;
+  margin-bottom: 5px;
+  transition: background 0.3s ease;
+}
+
+.subMenuItem:hover {
+  background: rgba(233, 69, 96, 0.1); /* Subtle hover effect */
+}
+
+.link {
+  text-decoration: none; /* Remove underline */
+  color: white;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.link:hover {
+  background: rgba(233, 69, 96, 0.1); /* Subtle hover effect */
+  color: #e94560; /* Accent color on hover */
+}

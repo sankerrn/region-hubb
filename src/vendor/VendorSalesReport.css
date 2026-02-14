@@ -1,0 +1,87 @@
+.sales-container {
+    padding: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9f9;
+    color: #333;
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .sales-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #222;
+  }
+  
+  .sales-date-inputs {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+  
+  .sales-date-inputs input,
+  .sales-date-inputs button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .sales-date-inputs button {
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border: none;
+  }
+  
+  .sales-date-inputs button:hover {
+    background-color: #45a049;
+  }
+  
+  .sales-table-container {
+    overflow-x: auto;
+  }
+  
+  .sales-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .sales-table th,
+  .sales-table td {
+    padding: 0.75rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .sales-table th {
+    background-color: #4CAF50;
+    color: white;
+  }
+  
+  .sales-table tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .no-sales {
+    text-align: center;
+    font-style: italic;
+    color: #888;
+    margin-top: 2rem;
+  }
+  .total-earnings {
+    text-align: right;
+    margin-top: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2e7d32;
+    padding-right: 10px;
+  }
+  

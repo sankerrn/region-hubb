@@ -1,0 +1,196 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  
+  .loading, .emptyState, .error {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.2rem;
+  }
+  
+  .error {
+    color: #d32f2f;
+  }
+  
+  .complaintsList {
+    display: grid;
+    gap: 1.5rem;
+  }
+  
+  .complaintCard {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+  }
+  
+  .complaintHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .complaintHeader h2 {
+    margin: 0;
+    font-size: 1.3rem;
+    color: #333;
+  }
+  
+  .status {
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .status.pending {
+    background-color: #FFA500;
+  }
+  
+  .status.resolved {
+    background-color: #32CD32;
+  }
+  
+  .status.rejected {
+    background-color: #FF0000;
+  }
+  
+  .meta {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .content {
+    margin-bottom: 1.5rem;
+  }
+  
+  .content h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+  }
+  
+  .content p {
+    color: #444;
+    line-height: 1.5;
+  }
+  
+  .productInfo {
+    margin-bottom: 1.5rem;
+  }
+  
+  .productInfo h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 0.5rem;
+  }
+  
+  .productCard {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    background: #f9f9f9;
+    padding: 1rem;
+    border-radius: 6px;
+  }
+  
+  .productCard img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+  
+  .productCard h4 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+  }
+  
+  .productCard p {
+    margin: 0.3rem 0;
+    color: #555;
+  }
+  
+  .replySection {
+    background: #f5f5f5;
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 3px solid #32CD32;
+  }
+  
+  .replySection h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+  }
+  
+  .replyButton {
+    padding: 0.8rem 1.5rem;
+    background: #000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+  }
+  
+  .replyButton:hover {
+    background: #333;
+  }
+  
+  .replyForm {
+    margin-top: 1rem;
+  }
+  
+  .replyForm textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    min-height: 120px;
+  }
+  
+  .formActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+  }
+  
+  .cancelButton {
+    padding: 0.8rem 1.5rem;
+    background: #f5f5f5;
+    color: #333;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .submitButton {
+    padding: 0.8rem 1.5rem;
+    background: #000;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  
+  .submitButton:hover {
+    background: #333;
+  }

@@ -1,0 +1,58 @@
+/* Navbar.module.css */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2e2e2e; /* dark header */
+  padding: 16px 32px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #ffae42; /* warm modern orange, changeable */
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLink {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  position: relative;
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: #ffae42;
+}
+
+.logoutLink {
+  display: flex;
+  align-items: center;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.logoutLink:hover {
+  color: #ffae42;
+}
+
+.logoutIcon {
+  font-size: 1.2rem;
+  margin-right: 6px;
+}
+
+.logoutText {
+  font-size: 1rem;
+}

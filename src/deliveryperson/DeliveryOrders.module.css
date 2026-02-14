@@ -1,0 +1,81 @@
+.container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .loading,
+  .error,
+  .noOrders {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+  }
+  
+  .ordersList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .orderCard {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .orderId {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .userDetails,
+  .addressDetails,
+  .cartItems {
+    margin-bottom: 15px;
+  }
+  
+  .userDetails h3,
+  .addressDetails h3,
+  .cartItems h3 {
+    font-size: 1.2rem;
+    color: #444;
+    margin-bottom: 10px;
+  }
+  
+  .cartItem {
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .cartItem p {
+    margin: 5px 0;
+    color: #666;
+  }
+  .acceptButton {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .acceptButton:hover {
+    background-color: #218838;
+  }

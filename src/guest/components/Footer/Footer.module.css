@@ -1,0 +1,21 @@
+.footer {
+  background: #ffffff;
+  color: rgba(0, 0, 0, 0.957);
+  padding: 20px;
+  text-align: center;
+  margin-top: auto; /* Push footer to the bottom */
+}
+
+.footerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.footer p:first-child {
+  font-weight: bold;
+}

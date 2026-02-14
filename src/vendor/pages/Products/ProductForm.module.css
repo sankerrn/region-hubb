@@ -1,0 +1,26 @@
+.container {
+    margin-top: 20px;
+  }
+  
+  .paper {
+    padding: 20px;
+  }
+  
+  .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .heading {
+    margin-bottom: 20px;
+  }
+  
+  .buttonContainer {
+    margin-top: 20px;
+  }
+  
+  .message {
+    margin-top: 20px;
+    color: green;
+  }

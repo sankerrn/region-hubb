@@ -1,0 +1,282 @@
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.section {
+  margin-top: 40px;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.error {
+  color: #e53935;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.success {
+  color: #43a047;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ---------- Rent Details ---------- */
+.rentDetailsBox {
+  background-color: #f7f7f7;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 32px;
+  transition: transform 0.3s ease;
+}
+
+.rentDetailsBox:hover {
+  transform: translateY(-5px);
+}
+
+.rentDetailsBox h6 {
+  color: #1976d2;
+  margin-bottom: 16px;
+}
+
+/* ---------- Due Payment Item ---------- */
+.duePaymentItem {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+  transition: all 0.3s ease;
+}
+
+.duePaymentItem:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  border-color: #1976d2;
+  transform: translateY(-4px);
+}
+
+.dueTitle {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.payNowButton {
+  margin-top: 16px;
+  background-color: #1976d2 !important;
+  color: #fff !important;
+  font-weight: 600;
+  padding: 8px 20px !important;
+  border-radius: 8px !important;
+  transition: background-color 0.3s ease !important;
+}
+
+.payNowButton:hover {
+  background-color: #1565c0 !important;
+}
+
+/* ---------- Payment Done Item ---------- */
+.paymentDoneItem {
+  background-color: #f0f4f8;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.paymentDoneTitle {
+  font-weight: 600;
+  color: #388e3c;
+  margin-bottom: 10px;
+}
+
+/* ---------- Payment Modal ---------- */
+.modalTitle {
+  font-weight: 700 !important;
+  color: #1a237e !important;
+}
+
+.dueDate,
+.amountToPay {
+  margin-bottom: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.cardPreview {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+/* ---------- Credit Card Styling ---------- */
+.creditCardContainer {
+  width: 320px;
+  height: 300px;
+  position: relative;
+  perspective: 1000px;
+}
+.creditCard {
+  width: 320px;
+  height: 200px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  position: relative;
+    transform-style: preserve-3d;
+  background: linear-gradient(135deg, #1a237e, #0d47a1);
+  transition: transform 0.6s ease-in-out;
+
+  transform: rotateY(0deg);
+
+}
+
+.cardFront {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+ flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  backface-visibility: hidden;
+
+}
+
+.cardBack {
+
+  background: linear-gradient(135deg, #263238, #455a64);
+  position: relative;
+  top: 0;
+  left: 0;
+  flex-direction: column;
+  justify-content: flex-start; /* Align content to the top */
+  padding-top: 20px;
+  transform: rotateY(180deg);
+  
+
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chipImage {
+  width: 40px;
+  height: auto;
+}
+
+.cardLogo {
+  width: 60px;
+  height: auto;
+}
+
+.cardLogoBack {
+  width: 60px;
+  height: auto;
+}
+
+.cardNumber {
+  letter-spacing: 2px;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px ;
+  padding-bottom: 20px;
+}
+
+.cardBottom {
+  display: flex;
+  justify-content: space-between;
+}
+
+.label {
+  font-size: 10px;
+  color: #bbb;
+}
+
+.blackStrip {
+  height: 40px;
+  width: 100%;
+  background-color: #000;
+  margin-bottom: 20px;
+}
+
+/* CVC box styling */
+.cvcBox {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 8px;
+  border-radius: 4px;
+  width: 60%;
+  padding-top: 20px;
+  margin-left: auto;
+  margin-right: 20px;
+}
+
+.cvcLabel {
+  color: #333;
+  margin-right: 10px;
+  font-size: 12px;
+}
+
+.cvcValue {
+  color: #000;
+  font-weight: 600;
+  transform: rotateY(180deg);
+}
+
+/* Visa logo at the bottom of the backside */
+.cardLogoBack {
+  display: flex;
+  align-items: center;
+  width: 60px;
+  height: auto;
+  transform: rotateY(180deg);
+  margin-left: 240px;
+  margin-top: 20px; 
+}
+
+
+/* ---------- Buttons ---------- */
+.MuiDialogActions-root button {
+  font-weight: 600 !important;
+  padding: 8px 20px !important;
+}
+
+.MuiDialogActions-root button:first-of-type {
+  color: #757575 !important;
+}
+
+.MuiDialogActions-root button:last-of-type {
+  background-color: #1976d2 !important;
+  color: #fff !important;
+}
+
+.MuiDialogActions-root button:last-of-type:hover {
+  background-color: #1565c0 !important;
+}

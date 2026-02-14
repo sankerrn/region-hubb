@@ -1,0 +1,63 @@
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .message {
+    color: green;
+    margin-bottom: 10px;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .form label {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+  }
+  
+  .form input,
+  .form textarea {
+    padding: 8px;
+    font-size: 14px;
+  }
+  
+  .gallery {
+    margin-top: 20px;
+  }
+  
+  .images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .imageContainer {
+    position: relative;
+  }
+  
+  .imageContainer img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+  }
+  
+  .imageContainer button {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+  }
+  
+  .addImagesForm {
+    margin-top: 10px;
+  }

@@ -1,0 +1,89 @@
+.container {
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.pageTitle {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.loading,
+.error,
+.emptyState {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 2rem;
+}
+
+.complaintsGrid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.complaintCard {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.complaintTitle {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.statusBadge {
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.metaInfo {
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  color: #666;
+}
+
+.complaintBody {
+  margin-top: 1rem;
+}
+
+.complaintText {
+  margin-bottom: 0.5rem;
+}
+
+.replyBox {
+  background: #f5f5f5;
+  padding: 0.8rem;
+  border-left: 4px solid #32cd32;
+  margin-top: 0.5rem;
+}
+
+.productBox {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  align-items: center;
+}
+
+.productImg {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.productDetails {
+  font-size: 0.95rem;
+}
